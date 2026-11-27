@@ -2,3 +2,6 @@
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
+{% if page.permalink == "/publications/" %}
+<script src="{{ base_path }}/assets/js/publications.js" defer></script>
+{% endif %}

@@ -7,6 +7,10 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching %}
-  {% include archive-single.html %}
+{% assign teaching_records = site.teaching | sort: "order" %}
+{% for post in teaching_records %}
+  <section class="teaching-record">
+    <h2>{{ post.title | escape }}</h2>
+    {{ post.content }}
+  </section>
 {% endfor %}

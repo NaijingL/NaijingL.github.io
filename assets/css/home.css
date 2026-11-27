@@ -1,0 +1,5 @@
+.page__content a,
+.page__content a:hover,
+.page__content a:focus {
+  text-decoration: none;
+}

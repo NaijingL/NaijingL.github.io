@@ -1,25 +1,34 @@
 ---
-title: "Language teaching"
+title: "Chinese language teaching"
 collection: teaching
-type: "Undergraduate and postgraduate course"
+type: "University courses"
 permalink: /teaching/2015-spring-teaching-1
-venue: ""
+venue: "Australian National University"
 location: "Canberra, Australia"
+order: 2
+excerpt: "Chinese language courses taught as lecturer, course coordinator, guest lecturer, and tutor."
 ---
 
-## School of Culture, History, and Language, Australian National University
-  - **CHIN2012**: Modern Chinese 1 (spoken), 2025, course coordinator.
-  - **ASIA2222**: Taiwanese Society and Politics, 2025, tutor.
-  - **CHIN3023**: Modern Chinese 6, 2024, course coordinator.
-  - **CHIN2017**: Modern Chinese 4, 2024, tutor.
-  - **CHIN3025**: Advanced Chinese B, 2024, guest lecture on Diplomatic discourse. 
-  - **CHIN2017**: Modern Chinese 2, 2023, tutor.
-  - **CHIN3022**: Modern Chinese 5, 2017 & 2018, tutor
-  - **CHIN2023**: Modern Chinese 2 (written), 2017, tutor
+## Chinese Studies Department, Australian National University
 
-## University of Botswana, lecturer (part-time)
-  - **CHN302**: Intermediate Chinese, 2022
-  - **CHN307**: HSK 3 Preparation, 2022
-  
-## Canberra Language School (Language training for the Australian Federal Government)
-  - **Mandarin**: Intensive language course (six-week), 2018 & 2017, instructor
+*Lecturer and course coordinator*
+
+- CHIN1012 — Modern Chinese 1: Semester 1, 2025.
+- CHIN3023 — Modern Chinese 6: Semester 2, 2024.
+
+*Guest lecturer*
+
+- CHIN3025 — Advanced Chinese (B): guest lecture, Semester 2, 2024.
+
+*Tutor*
+
+- ASIA2222 — Taiwanese Society and Politics: 2025 summer intensive.
+- CHIN1013 — Modern Chinese 1: 2018, 2024, and 2025.
+- CHIN2022 — Modern Chinese 2: 2023.
+- CHIN2017 — Modern Chinese 3: 2024.
+- CHIN1012 — Modern Chinese 1: 2018.
+- CHIN3022 — Modern Chinese 5: 2017 and 2018.
+
+## Teaching recognition
+
+- **2024:** Nomination for the Award of Excellence in Teaching, College of Asia and the Pacific, Australian National University.

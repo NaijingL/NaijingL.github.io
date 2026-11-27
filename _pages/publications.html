@@ -5,28 +5,68 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign title_shown = false %}
-    {% assign category_publications = site.publications | where: "category", category[0] | sort: "date" | reverse %}
-    {% for post in category_publications %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% assign sorted_publications = site.publications | sort: "date" | reverse %}
-  {% for post in sorted_publications %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if author.googlescholar %}
+  <p>You can also find my articles on <a href="{{ author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
+
+<div class="publication-filters" aria-label="Filter publications">
+  <div class="publication-filter">
+    <label for="publication-search">Search</label>
+    <input id="publication-search" type="search" placeholder="Title, author, or venue" autocomplete="off">
+  </div>
+  <div class="publication-filter">
+    <label for="publication-type">Type</label>
+    <select id="publication-type">
+      <option value="">All types</option>
+      {% assign publication_types = site.data.publications | map: "type" | uniq | sort %}
+      {% for publication_type in publication_types %}
+        <option value="{{ publication_type | downcase | escape }}">{{ publication_type }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="publication-filter">
+    <label for="publication-year">Date</label>
+    <select id="publication-year">
+      <option value="">All dates</option>
+      {% assign publication_years = site.data.publications | map: "year" | uniq | sort | reverse %}
+      {% for publication_year in publication_years %}
+        {% unless publication_year == blank %}
+          <option value="{{ publication_year }}">{{ publication_year }}</option>
+        {% endunless %}
+      {% endfor %}
+      <option value="undated">Undated</option>
+    </select>
+  </div>
+</div>
+
+<p id="publication-count" class="publication-count" role="status" aria-live="polite"></p>
+
+<div id="publication-list" class="publication-list">
+  {% assign publications = site.data.publications | sort: "order" %}
+  {% for publication in publications %}
+    {% capture search_text %}{{ publication.title }} {{ publication.authors }} {{ publication.venue }} {{ publication.status }} {{ publication.type }}{% endcapture %}
+    {% assign title_resource = publication.resources | first %}
+    <article class="publication-item"
+      data-publication
+      data-type="{{ publication.type | downcase | escape }}"
+      data-year="{{ publication.year }}"
+      data-search="{{ search_text | strip_html | downcase | escape }}">
+      <p class="publication-citation">
+        <span class="publication-authors">{{ publication.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% if publication.year_label != "" %} ({{ publication.year_label }}){% endif %}.
+        {% if title_resource %}<a class="publication-title" href="{{ title_resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
+        {% if publication.venue != "" %} <span class="publication-venue">{{ publication.venue | escape }}</span>.{% endif %}
+        {% if publication.status %} <span class="publication-status">{{ publication.status | escape }}</span>{% endif %}
+      </p>
+      <div class="publication-actions">
+        {% for resource in publication.resources %}
+          <a class="publication-resource" href="{{ resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ resource.label | escape }}</a>
+        {% endfor %}
+        <button class="publication-cite" type="button" aria-label="Copy citation for {{ publication.title | escape }}" aria-live="polite" data-citation="{{ publication.citation | escape }}">Cite</button>
+      </div>
+    </article>
+  {% endfor %}
+</div>
+
+<p id="publication-empty" class="publication-empty" hidden>No publications match these filters.</p>

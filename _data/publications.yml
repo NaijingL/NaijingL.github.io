@@ -1,0 +1,239 @@
+- order: 1
+  type: Journal article
+  year: "2026"
+  year_label: "2026"
+  title: "Phonetic Characterization of Stop Manner Contrasts in Four Australian Languages"
+  authors: "Mitch Browne, Michael Proctor, Mark Harvey, Jane Simpson, Robert Mailhammer, Harriet Carpenter, and **Naijing Liu**"
+  venue: "Journal of the International Phonetic Association"
+  citation: >-
+    Browne, Mitch, Michael Proctor, Mark Harvey, Jane Simpson, Robert Mailhammer, Harriet Carpenter, and Naijing Liu. 2026. “Phonetic Characterization of Stop Manner Contrasts in Four Australian Languages.” Journal of the International Phonetic Association.
+
+- order: 2
+  type: Conference paper
+  year: "2026"
+  year_label: "2026"
+  title: "WARDEN: Endangered Indigenous Language Transcription and Translation with 6 Hours of Training Data"
+  authors: "Yunzhong Hou, **Naijing Liu**, and Liang Zheng"
+  venue: "NeurIPS 2026 Workshop LP4FM"
+  citation: >-
+    Hou, Yunzhong, Naijing Liu, and Liang Zheng. 2026. “WARDEN: Endangered Indigenous Language Transcription and Translation with 6 Hours of Training Data.” NeurIPS 2026 Workshop LP4FM.
+  resources:
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=3TbXxLpl4s"
+
+- order: 3
+  type: Journal article
+  year: ""
+  year_label: ""
+  title: "Particles at the Interface between Information Structure and Discourse in Tsum"
+  authors: "**Naijing Liu**"
+  venue: "Festschrift volume in De Gruyter Brill’s Pacific Linguistics series"
+  status: "Under review"
+  citation: >-
+    Liu, Naijing. “Particles at the Interface between Information Structure and Discourse in Tsum.” Manuscript under review for a Festschrift volume in De Gruyter Brill’s Pacific Linguistics series.
+
+- order: 4
+  type: Journal article
+  year: ""
+  year_label: ""
+  title: "From monk-killing to blessing: the moral afterlives of yartsa gunbu"
+  authors: "**Naijing Liu** and Liang Chen"
+  venue: "Anthropology Today"
+  status: "Under review"
+  citation: >-
+    Liu, Naijing, and Liang Chen. “From monk-killing to blessing: the moral afterlives of yartsa gunbu.” Manuscript under review at Anthropology Today.
+
+- order: 5
+  type: Book review
+  year: "2024"
+  year_label: "2024"
+  title: "Book review: Words of Wonders (2nd edition and Chinese version)"
+  authors: "**Naijing Liu** and Liang Chen"
+  venue: "Shanghai Book Review; published in Chinese"
+  citation: >-
+    Liu, Naijing, and Liang Chen. 2024. “Book review: Words of Wonders (2nd edition and Chinese version) by Nicholas Evans.” Shanghai Book Review (published in Chinese).
+  resources:
+    - label: Review
+      url: "https://m.thepaper.cn/newsDetail_forward_28821434"
+
+- order: 6
+  type: Book chapter
+  year: "2023"
+  year_label: "2023"
+  title: "The post-pandemic ‘Transformation’ Crisis in African Universities: Strike in the University of Botswana"
+  authors: "Chen, Liang, and **Naijing Liu**"
+  venue: "In Opportunity in Crisis: Africa in a Changing World, edited by H. Liu and J. Wang. The Commercial Press, Beijing."
+  citation: >-
+    Chen, Liang, and Naijing Liu. 2023. “The post-pandemic ‘Transformation’ Crisis in African Universities: Strike in the University of Botswana.” In Opportunity in Crisis: Africa in a Changing World, edited by H. Liu and J. Wang. Beijing: The Commercial Press.
+  resources:
+    - label: PDF
+      url: "https://naijingl.github.io/files/陈亮_刘乃菁_全球地方化_疫情下非洲公立大学的转型危机_en.pdf"
+
+- order: 7
+  type: Book review
+  year: "2020"
+  year_label: "2020"
+  title: "Book review: Learning and Using Languages in Ethnographic Research"
+  authors: "**Naijing Liu**"
+  venue: "Social Anthropology/Anthropologie Sociale"
+  citation: >-
+    Liu, Naijing. 2020. “Book review: Learning and Using Languages in Ethnographic Research,” edited by Robert Gibb, Annabel Tremlett, and Julien Danero Iglesias. Social Anthropology/Anthropologie Sociale. https://doi.org/10.1111/1469-8676.12985.
+  resources:
+    - label: DOI
+      url: "https://doi.org/10.1111/1469-8676.12985"
+
+- order: 8
+  type: Journal article
+  year: "2016"
+  year_label: "2016"
+  title: "Diagnosing a contact history for Tsum"
+  authors: "Nanda Dhakal, Dubi, M. Donohue, B. Gautam, and **Naijing Liu**"
+  venue: "Nepalese Linguistics, 31, 14–20"
+  citation: >-
+    Nanda Dhakal, Dubi, M. Donohue, B. Gautam, and Naijing Liu. 2016. “Diagnosing a contact history for Tsum.” Nepalese Linguistics 31: 14–20.
+  resources:
+    - label: PDF
+      url: "https://naijingl.github.io/files/Diagnosing_a_contact_history_for_Tsum.pdf"
+
+- order: 9
+  type: Journal article
+  year: "2012"
+  year_label: "2012"
+  title: "Study of monosyllabic tones in the Tianjin Dialect"
+  authors: "**Naijing Liu**"
+  venue: "Modern Language: Linguistic Research, 3, 10–11; published in Chinese"
+  citation: >-
+    Liu, Naijing. 2012. “Study of monosyllabic tones in the Tianjin Dialect.” Modern Language: Linguistic Research 3: 10–11. Published in Chinese.
+
+- order: 10
+  type: Journal article
+  year: "2012"
+  year_label: "2012"
+  title: "An analysis of the restriction of the first appearance and the second appearance in the autobiography text"
+  authors: "**Naijing Liu**"
+  venue: "Journal of Language and Literature Studies, 1, 13–15; published in Chinese; AMI-listed and CASS core journal"
+  citation: >-
+    Liu, Naijing. 2012. “An analysis of the restriction of the first appearance and the second appearance in the autobiography text.” Journal of Language and Literature Studies 1: 13–15. Published in Chinese.
+  resources:
+    - label: PDF
+      url: "https://naijingl.github.io/files/浅析自传语篇.pdf"
+
+- order: 11
+  type: Journal article
+  year: "2012"
+  year_label: "2012"
+  title: "A linguistic analysis of lyrics in Indie Pop Songs"
+  authors: "**Naijing Liu**"
+  venue: "Literature Education, 3, 113–115; published in Chinese"
+  citation: >-
+    Liu, Naijing. 2012. “A linguistic analysis of lyrics in Indie Pop Songs.” Literature Education 3: 113–115. Published in Chinese. The project received the Outstanding Scientific Research Project award from Central China Normal University in 2013.
+  resources:
+    - label: PDF
+      url: "https://naijingl.github.io/files/浅析小清新风格歌词_刘乃菁1.pdf"
+
+- order: 12
+  type: Documentation collection
+  year: "2026"
+  year_label: "2025–2027"
+  title: "Documenting Kuke: the linguistic ecology of a ‘stolen’ language in Nepal"
+  authors: "**Naijing Liu**"
+  venue: "ELAR language documentation archive"
+  citation: >-
+    Liu, Naijing. 2026. “Documenting Kuke: the linguistic ecology of a ‘stolen’ language in Nepal.” ELAR. Collection DK0839.
+  resources:
+    - label: Collection
+      url: "https://www.elararchive.org/dk0839"
+    - label: Handle
+      url: "https://hdl.handle.net/2196/539e5e86-eb44-4f42-82ab-63ac02570bc0"
+
+- order: 13
+  type: Documentation collection
+  year: "2026"
+  year_label: "2026"
+  title: "Documenting Tsum"
+  authors: "**Naijing Liu**"
+  venue: "Sustainable Digital Scholarship, Bodleian Libraries, University of Oxford"
+  citation: >-
+    Liu, Naijing. 2026. “Documenting Tsum.” Sustainable Digital Scholarship, Bodleian Libraries, University of Oxford.
+
+- order: 14
+  type: Documentation collection
+  year: "2024"
+  year_label: "2024"
+  title: "Kutang (Kuke)"
+  authors: "**Naijing Liu**, collector"
+  venue: "PARADISEC Collection NL3; open access"
+  citation: >-
+    Liu, Naijing, collector. 2024. “Kutang (Kuke).” PARADISEC Collection NL3. Open access.
+  resources:
+    - label: DOI
+      url: "https://doi.org/10.26278/HMMT-0782"
+
+- order: 15
+  type: Documentation collection
+  year: "2016"
+  year_label: "2016–present"
+  title: "Tsum Data Collection"
+  authors: "**Naijing Liu**, collector"
+  venue: "PARADISEC Collection NL1; open access"
+  citation: >-
+    Liu, Naijing, collector. 2016–present. “Tsum Data Collection.” PARADISEC Collection NL1. Open access.
+  resources:
+    - label: Collection
+      url: "https://catalog.paradisec.org.au/collections/NL1"
+
+- order: 16
+  type: Documentation collection
+  year: "2016"
+  year_label: "2016–2018"
+  title: "Tianjin Recordings"
+  authors: "**Naijing Liu**, collector"
+  venue: "PARADISEC Collection NL2; open access"
+  citation: >-
+    Liu, Naijing, collector. 2016–2018. “Tianjin Recordings.” PARADISEC Collection NL2. Open access.
+  resources:
+    - label: DOI
+      url: "https://doi.org/10.26278/X8KJ-1567"
+
+- order: 17
+  type: Other research output
+  year: "2026"
+  year_label: "2026"
+  title: "Living Traditions of Tsum Valley"
+  authors: "**Naijing Liu** and Tsering Bhuti Lama"
+  venue: "Community material"
+  citation: >-
+    Liu, Naijing, and Tsering Bhuti Lama. 2026. Community material: “Living Traditions of Tsum Valley.”
+
+- order: 18
+  type: Other research output
+  year: "2026"
+  year_label: "2026–ongoing"
+  title: "Kuke: a Place of Stories"
+  authors: "**Naijing Liu** and Dolma Choekyi Lama"
+  venue: "Community material webpage; ongoing project"
+  citation: >-
+    Liu, Naijing, and Dolma Choekyi Lama. 2026–ongoing. Community material webpage: “Kuke: a Place of Stories.”
+
+- order: 19
+  type: Other research output
+  year: "2018"
+  year_label: "2018"
+  title: "The Traditional Food of Tsum: San"
+  authors: "**Naijing Liu**"
+  venue: "Community material"
+  citation: >-
+    Liu, Naijing. 2018. Community material: “The Traditional Food of Tsum: San.”
+  resources:
+    - label: View material
+      url: "https://www.academia.edu/40563743/The_Traditional_Food_of_Tsum_San"
+
+- order: 20
+  type: Other research output
+  year: "2017"
+  year_label: "2017"
+  title: "The Heart of Tsum"
+  authors: "**Naijing Liu** and L. Chen"
+  venue: "Exhibited in The Art of Anthropology, Australian Centre on China in the World Gallery, Australian National University, Canberra, 29 September–20 October"
+  citation: >-
+    Liu, Naijing, and L. Chen. 2017. “The Heart of Tsum.” Exhibited in The Art of Anthropology: A Visual Anthropology Exhibition, Australian Centre on China in the World Gallery, Australian National University, Canberra, 29 September–20 October.

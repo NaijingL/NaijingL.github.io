@@ -1,29 +1,26 @@
 ---
-title: "Teaching in linguistics"
+title: "Linguistics teaching"
 collection: teaching
-type: "Undergraduate and postgraduate course"
+type: "University courses"
 permalink: /teaching/2014-spring-teaching-1
-venue: ""
-location: "Canberra, Australia"
+venue: "Australian National University; University of Canberra"
+location: "Australia"
+order: 1
+excerpt: "Lecturing, course convening, tutoring, teaching assistance, and guest lectures in linguistics."
 ---
 
 ## Faculty of Education, University of Canberra
-  - **G11384**: Study of Language, 2024 S1, unit convenor
-  - **G11388**: English Grammar, 2024 S2, unit convenor
-  
+
+*Lecturer and course convener*
+
+- G11384 — Study of Language: Semester 1, 2024.
+- G11388 — English Grammar: Semester 2, 2024.
+
 ## Department of Linguistics, Australian National University
-  - **LING2010/6010**: Phonetics and Phonology, 2023, guest lecture on Non-linear Phonology.
-  - **LING3035**: Semantic typology, 2020 & 2021, teaching assistant to Prof. Nicholas Evans. 
-  - **LING2010/6010**: Phonetics and Phonology, 2019, guest lecture on Tone.
-  - **LING1001**: Introduction to the study of language, 2017, tutor.
 
-## Chinese studies, Australian National University
-  - **CHIN2012**: Modern Chinese 1 (spoken), 2025, course coordinator.
-  - **ASIA2222**: Taiwanese Society and Politics, 2025, tutor.
-  - **CHIN3023**: Modern Chinese 6, 2024, course coordinator.
-  - **CHIN2017**: Modern Chinese 4, 2024, tutor.
-  - **CHIN3025**: Advanced Chinese B, 2024, guest lecture on Diplomatic discourse. 
-  - **CHIN2017**: Modern Chinese 2, 2023, tutor.
+*Teaching assistant, tutor, and guest lecturer*
 
-
-
+- LING2010/6010 — Phonetics and Phonology: guest lecture on Non-linear Phonology, 2023.
+- LING3035 — Semantic Typology: teaching assistant to Professor Nicholas Evans, 2020 and 2021.
+- LING2010/6010 — Phonetics and Phonology: guest lecture on Tone, 2019.
+- LING1001 — Introduction to the Study of Language: tutor, 2017.
