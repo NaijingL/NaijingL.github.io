@@ -59,10 +59,10 @@ author_profile: true
       data-year="{{ publication.year }}"
       data-search="{{ search_text | strip_html | downcase | escape }}">
       <p class="publication-citation">
+        {% if publication.status %}<span class="publication-status">{{ publication.status | escape }}</span> {% endif %}
         <span class="publication-authors">{{ publication.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% if publication.year_label != "" %} ({{ publication.year_label }}){% endif %}.
         {% if title_url != "" and title_url != "#" %}<a class="publication-title" href="{{ title_url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
         {% if publication.venue != "" %} <span class="publication-venue">{{ publication.venue | escape }}</span>.{% endif %}
-        {% if publication.status %} <span class="publication-status">{{ publication.status | escape }}</span>{% endif %}
       </p>
       <div class="publication-actions">
         {% for resource in publication.resources %}

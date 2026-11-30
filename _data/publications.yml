@@ -1,4 +1,4 @@
-- order: 1
+- order: 3
   type: Journal article
   category: Research publication
   year: "2026"
@@ -9,7 +9,7 @@
   citation: >-
     Browne, Mitch, Michael Proctor, Mark Harvey, Jane Simpson, Robert Mailhammer, Harriet Carpenter, and Naijing Liu. 2026. “Phonetic Characterization of Stop Manner Contrasts in Four Australian Languages.” Journal of the International Phonetic Association.
 
-- order: 2
+- order: 4
   type: Conference paper
   category: Research publication
   year: "2026"
@@ -23,7 +23,7 @@
     - label: OpenReview
       url: "https://openreview.net/forum?id=3TbXxLpl4s"
 
-- order: 3
+- order: 1
   type: Book chapter
   category: Research publication
   year: ""
@@ -35,7 +35,7 @@
   citation: >-
     Liu, Naijing. “Particles at the Interface between Information Structure and Discourse in Tsum.” Manuscript under review for a Festschrift volume in De Gruyter Brill’s Pacific Linguistics series.
 
-- order: 4
+- order: 2
   type: Journal article
   category: Research publication
   year: ""
