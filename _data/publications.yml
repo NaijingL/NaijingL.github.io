@@ -253,6 +253,9 @@
   venue: "Community material webpage; ongoing project"
   citation: >-
     Liu, Naijing, and Dolma Choekyi Lama. 2026–ongoing. Community material webpage: “Kuke: a Place of Stories.”
+  resources:
+    - label: Website
+      url: "https://naijingl.github.io/kukepeople.githu.io/"
 
 - order: 19
   id: traditional-food-tsum
