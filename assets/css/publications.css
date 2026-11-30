@@ -16,7 +16,7 @@
   display: block;
   margin-bottom: 0.35rem;
   font-weight: 700;
-  color: #344f62;
+  color: #494e52;
 }
 
 .publication-filter input,
@@ -61,11 +61,11 @@
 
 .publication-title {
   font-weight: 400;
-  color: #000;
+  color: #494e52;
 }
 
 .publication-authors {
-  color: #344f62;
+  color: #494e52;
 }
 
 .archive a.publication-title {
@@ -89,7 +89,7 @@
 
 .publication-venue {
   font-style: italic;
-  color: #000;
+  color: #494e52;
 }
 
 .publication-status {
@@ -98,7 +98,7 @@
   padding: 0.08rem 0.45rem;
   border-radius: 0.2rem;
   background: #e8edef;
-  color: #000;
+  color: #494e52;
   font-size: 0.8em;
   font-style: normal;
   white-space: nowrap;
@@ -118,7 +118,7 @@
   border: 1px solid #c7cbbf;
   border-radius: 0.2rem;
   background: #faf5e9;
-  color: #344f62;
+  color: #494e52;
   font-size: 0.82em;
   line-height: 1.5;
   text-decoration: none;
