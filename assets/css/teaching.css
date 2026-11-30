@@ -1,25 +1,37 @@
 .teaching-record {
   margin: 0 0 1.25rem;
   line-height: 1.45;
+  color: #41494b;
 }
 
 .teaching-record > h2:first-child {
   margin: 1rem 0 0.65rem;
   font-size: 1.15em;
+  color: #235d59;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #ccc9b6;
 }
 
 .teaching-record h2 {
   margin: 0.9rem 0 0.3rem;
   font-size: 1em;
+  color: #344f62;
 }
 
 .teaching-record h3 {
   margin: 0.65rem 0 0.25rem;
   font-size: 0.95em;
+  color: #344f62;
 }
 
 .teaching-record p {
   margin: 0.2rem 0 0.35rem;
+}
+
+.teaching-record p > em {
+  color: #785c40;
+  font-style: italic;
+  font-weight: 400;
 }
 
 .teaching-record ul {
@@ -29,4 +41,8 @@
 
 .teaching-record li {
   margin-bottom: 0.2rem;
+}
+
+.teaching-record li::marker {
+  color: #54736c;
 }
