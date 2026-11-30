@@ -4,13 +4,41 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
-
 {% include base_path %}
-
 {% assign teaching_records = site.teaching | sort: "order" %}
-{% for post in teaching_records %}
-  <section class="teaching-record">
-    <h2>{{ post.title | escape }}</h2>
-    {{ post.content }}
+<div class="teaching-portfolio">
+  <header class="teaching-introduction">
+    <p class="teaching-eyebrow">Courses / Teaching roles / Recognition</p>
+    <p class="teaching-intro">Teaching across linguistics and Chinese studies.</p>
+    <p class="teaching-intro-note">Experience in lecturing, course coordination, tutoring, and guest lectures.</p>
+  </header>
+  <nav class="teaching-nav" aria-label="Teaching sections">
+    <a href="#teaching-1"><span aria-hidden="true">01</span> Linguistics</a>
+    <a href="#teaching-2"><span aria-hidden="true">02</span> Chinese studies</a>
+    <a href="#teaching-recognition"><span aria-hidden="true">03</span> Recognition</a>
+  </nav>
+  {% for post in teaching_records %}
+  <section class="teaching-record" id="teaching-{{ forloop.index }}" aria-labelledby="teaching-title-{{ forloop.index }}">
+    <header class="teaching-section-heading">
+      <p class="teaching-number" aria-hidden="true">0{{ forloop.index }}</p>
+      <h2 id="teaching-title-{{ forloop.index }}">{{ post.title | escape }}</h2>
+    </header>
+    <div class="teaching-content">{{ post.content | markdownify }}</div>
   </section>
-{% endfor %}
+  {% endfor %}
+  <section class="teaching-recognition" id="teaching-recognition" aria-labelledby="teaching-recognition-title">
+    <header class="teaching-section-heading">
+      <p class="teaching-number" aria-hidden="true">03</p>
+      <h2 id="teaching-recognition-title">Teaching recognition</h2>
+    </header>
+    <div class="recognition-content">
+      {% for post in teaching_records %}
+      {% for recognition in post.recognition %}
+      <p class="recognition-year">{{ recognition.year }}</p>
+      <h3>{{ recognition.title | escape }}</h3>
+      <p>{{ recognition.institution | escape }}</p>
+      {% endfor %}
+      {% endfor %}
+    </div>
+  </section>
+</div>

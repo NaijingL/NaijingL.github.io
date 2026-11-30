@@ -7,6 +7,11 @@ author_profile: true
 
 {% include base_path %}
 
+<header class="publications-introduction">
+  <p class="publications-eyebrow">Research / Documentation / Community materials</p>
+  <p class="publications-intro">Publications and research outputs.</p>
+</header>
+
 {% if author.googlescholar %}
   <p>You can also find my articles on <a href="{{ author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
@@ -48,7 +53,11 @@ author_profile: true
     {% assign category_publications = publications | where: "category", category.type %}
     {% if category_publications.size > 0 %}
     <section class="publication-group" data-publication-group aria-labelledby="publication-group-{{ category.type | slugify }}">
-      <h2 class="publication-group-title" id="publication-group-{{ category.type | slugify }}">{{ category.title }}</h2>
+      <header class="publication-group-heading">
+        <p class="publication-group-number" aria-hidden="true">0{{ forloop.index }}</p>
+        <h2 class="publication-group-title" id="publication-group-{{ category.type | slugify }}">{{ category.title }}</h2>
+      </header>
+      <div class="publication-group-items">
   {% for publication in category_publications %}
     {% capture search_text %}{{ publication.title }} {{ publication.authors }} {{ publication.venue }} {{ publication.status }} {{ publication.type }}{% endcapture %}
     {% assign title_resource = publication.resources | first %}
@@ -75,6 +84,7 @@ author_profile: true
       </div>
     </article>
   {% endfor %}
+      </div>
     </section>
     {% endif %}
   {% endfor %}
