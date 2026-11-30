@@ -13,6 +13,9 @@
   var publications = Array.prototype.slice.call(
     list.querySelectorAll("[data-publication]")
   );
+  var groups = Array.prototype.slice.call(
+    list.querySelectorAll("[data-publication-group]")
+  );
 
   function updateList() {
     var query = search.value.trim().toLowerCase();
@@ -29,6 +32,10 @@
 
       publication.hidden = !show;
       if (show) visible += 1;
+    });
+
+    groups.forEach(function (group) {
+      group.hidden = !group.querySelector("[data-publication]:not([hidden])");
     });
 
     count.textContent = "Showing " + visible + " of " + publications.length + " publications";

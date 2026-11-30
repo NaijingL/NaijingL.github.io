@@ -20,9 +20,8 @@ author_profile: true
     <label for="publication-type">Type</label>
     <select id="publication-type">
       <option value="">All types</option>
-      {% assign publication_types = site.data.publications | map: "type" | uniq | sort %}
-      {% for publication_type in publication_types %}
-        <option value="{{ publication_type | downcase | escape }}">{{ publication_type }}</option>
+      {% for category in site.data.publication_categories %}
+        <option value="{{ category.type | downcase | escape }}">{{ category.title }}</option>
       {% endfor %}
     </select>
   </div>
@@ -45,7 +44,12 @@ author_profile: true
 
 <div id="publication-list" class="publication-list">
   {% assign publications = site.data.publications | sort: "order" %}
-  {% for publication in publications %}
+  {% for category in site.data.publication_categories %}
+    {% assign category_publications = publications | where: "type", category.type %}
+    {% if category_publications.size > 0 %}
+    <section class="publication-group" data-publication-group aria-labelledby="publication-group-{{ forloop.index }}">
+      <h2 class="publication-group-title" id="publication-group-{{ forloop.index }}">{{ category.title }}</h2>
+  {% for publication in category_publications %}
     {% capture search_text %}{{ publication.title }} {{ publication.authors }} {{ publication.venue }} {{ publication.status }} {{ publication.type }}{% endcapture %}
     {% assign title_resource = publication.resources | first %}
     <article class="publication-item"
@@ -55,7 +59,7 @@ author_profile: true
       data-search="{{ search_text | strip_html | downcase | escape }}">
       <p class="publication-citation">
         <span class="publication-authors">{{ publication.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% if publication.year_label != "" %} ({{ publication.year_label }}){% endif %}.
-        {% if title_resource %}<a class="publication-title" href="{{ title_resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
+        {% if title_resource.url != blank %}<a class="publication-title" href="{{ title_resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
         {% if publication.venue != "" %} <span class="publication-venue">{{ publication.venue | escape }}</span>.{% endif %}
         {% if publication.status %} <span class="publication-status">{{ publication.status | escape }}</span>{% endif %}
       </p>
@@ -66,6 +70,9 @@ author_profile: true
         <button class="publication-cite" type="button" aria-label="Copy citation for {{ publication.title | escape }}" aria-live="polite" data-citation="{{ publication.citation | escape }}">Cite</button>
       </div>
     </article>
+  {% endfor %}
+    </section>
+    {% endif %}
   {% endfor %}
 </div>
 

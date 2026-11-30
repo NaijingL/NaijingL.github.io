@@ -1,0 +1,12 @@
+- type: Journal article
+  title: Journal Articles
+- type: Conference paper
+  title: Conference Papers
+- type: Book chapter
+  title: Book Chapters
+- type: Book review
+  title: Book Reviews
+- type: Documentation collection
+  title: Documentation Collections
+- type: Other research output
+  title: Other Research Outputs

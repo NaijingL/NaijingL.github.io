@@ -6,6 +6,12 @@
   align-items: end;
 }
 
+.publication-group[hidden],
+.publication-item[hidden],
+.publication-empty[hidden] {
+  display: none !important;
+}
+
 .publication-filter label {
   display: block;
   margin-bottom: 0.35rem;
@@ -28,6 +34,17 @@
 .publication-item {
   padding: 1.1rem 0;
   border-bottom: 1px solid #e4e4e4;
+}
+
+.publication-group-title {
+  margin: 1.5rem 0 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e4e4e4;
+  font-size: 1.15em;
+}
+
+.publication-group:first-child .publication-group-title {
+  margin-top: 1rem;
 }
 
 .publication-item:first-child {
