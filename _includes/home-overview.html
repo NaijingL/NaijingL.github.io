@@ -20,13 +20,10 @@
     <div><p class="eyebrow">01 / Languages, communities &amp; archives</p><h2 id="fieldwork-title">Languages &amp; Fieldwork</h2></div>
     <a class="section-link" href="{{ base_path }}/portfolio/">Explore the portfolio ↗</a>
   </div>
-  <div class="fieldwork-grid">
-    <figure><img src="{{ base_path }}/images/TSUM.jpg" alt="Fieldwork in Lower Tsum, Nepal" loading="lazy"><figcaption>Fieldwork in Lower Tsum, Nepal.</figcaption></figure>
-    <div class="language-index">
+  <div class="language-index">
       {% for language in languages %}
       <a href="{{ base_path }}/portfolio/#{{ language.anchor }}"><span class="index-number">0{{ forloop.index }}</span><span><strong>{{ language.title | escape }}</strong><small>{{ language.region | escape }}</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
       {% endfor %}
-    </div>
   </div>
 </section>
 {% assign selected_outputs = site.data.publications | where: "category", "Research publication" | sort: "order" %}
