@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Homepage"
+title                    : "Naijing Liu | Linguist"
 title_separator          : "-"
 name                     : "Naijing Liu"
-description              : "..."
+description              : "Naijing Liu is a linguist at the University of Oxford working on prosody, phonology, language documentation, and languages of the Himalayas."
 url                      : https://NaijingL.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "NaijingL/NaijingL.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -101,7 +101,7 @@ author:
   employer         :
   pubmed           :  #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    :  #"http://yourfullgooglescholarurl.com"
-  email            : "Naijing.Liu@anu.edu.au"
+  email            : "naijing.liu@ling-phil.ox.ac.uk"
   academia         : "https://anu-au.academia.edu/NaijingLiu"
   uri              :
   bitbucket        :
@@ -110,7 +110,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "academicpages"
+  github           : "NaijingL"
   google_plus      :
   keybase          :
   instagram        :

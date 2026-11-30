@@ -39,6 +39,24 @@ author_profile: true
       <figcaption>{{ language.caption | escape }}</figcaption>
     </figure>
     {% endif %}
+    {% if language.materials %}
+    <div class="language-materials">
+      <h3>Community materials</h3>
+      {% for material in language.materials %}
+      <article class="language-material">
+        <a class="material-cover" href="{{ base_path }}{{ material.url }}" aria-label="{{ material.link_label | escape }}: {{ material.title | escape }}">
+          <img src="{{ base_path }}{{ material.image }}" alt="{{ material.image_alt | escape }}" loading="lazy">
+        </a>
+        <div>
+          <h4>{{ material.title | escape }}</h4>
+          <p class="material-byline">{{ material.authors | escape }} · {{ material.year }}</p>
+          <p>{{ material.description | escape }}</p>
+          <a href="{{ base_path }}{{ material.url }}">{{ material.link_label | escape }}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
   </section>
   {% endfor %}
 

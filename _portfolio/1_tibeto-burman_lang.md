@@ -10,6 +10,15 @@ excerpt: "Research on Tsum phonology and prosody, language documentation, and co
 image: /images/TSUM.jpg
 image_alt: "Naijing Liu holding recording equipment during a conversation in Lower Tsum."
 caption: "Fieldwork in Lower Tsum, Nepal."
+materials:
+  - title: "Living Traditions of Tsum Valley"
+    authors: "Naijing Liu and Tsering Bhuti Lama"
+    year: 2026
+    description: "A community booklet on the living traditions of Tsum Valley."
+    image: /images/tsum-living-traditions-cover.png
+    image_alt: "Front and back cover of Living Traditions of Tsum Valley, with photographs from Tsum Valley."
+    url: /files/Living_Traditions_of_Tsum_Valley_cover.pdf
+    link_label: "View cover (PDF)"
 resources:
   - label: "Tsum archive · PARADISEC NL1"
     url: "https://catalog.paradisec.org.au/collections/NL1"

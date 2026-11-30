@@ -1,4 +1,5 @@
 - order: 3
+  id: stop-manner-contrasts
   type: Journal article
   category: Research publication
   year: "2026"
@@ -10,6 +11,7 @@
     Browne, Mitch, Michael Proctor, Mark Harvey, Jane Simpson, Robert Mailhammer, Harriet Carpenter, and Naijing Liu. 2026. “Phonetic Characterization of Stop Manner Contrasts in Four Australian Languages.” Journal of the International Phonetic Association.
 
 - order: 4
+  id: warden
   type: Conference paper
   category: Research publication
   year: "2026"
@@ -24,6 +26,7 @@
       url: "https://openreview.net/forum?id=3TbXxLpl4s"
 
 - order: 1
+  id: particles-tsum
   type: Book chapter
   category: Research publication
   year: ""
@@ -36,6 +39,7 @@
     Liu, Naijing. “Particles at the Interface between Information Structure and Discourse in Tsum.” Manuscript under review for a volume in De Gruyter Brill’s Pacific Linguistics series.
 
 - order: 2
+  id: yartsa-gunbu
   type: Journal article
   category: Research publication
   year: ""
@@ -48,6 +52,7 @@
     Liu, Naijing, and Liang Chen. “From monk-killing to blessing: the moral afterlives of yartsa gunbu.” Manuscript under review at Anthropology Today.
 
 - order: 5
+  id: words-of-wonders-review
   type: Book review
   category: Book review
   year: "2024"
@@ -62,6 +67,7 @@
       url: "https://m.thepaper.cn/newsDetail_forward_28821434"
 
 - order: 6
+  id: botswana-universities
   type: Book chapter
   category: Research publication
   year: "2023"
@@ -76,6 +82,7 @@
       url: "https://naijingl.github.io/files/陈亮_刘乃菁_全球地方化_疫情下非洲公立大学的转型危机_en.pdf"
 
 - order: 7
+  id: ethnographic-languages-review
   type: Book review
   category: Book review
   year: "2020"
@@ -90,6 +97,7 @@
       url: "https://doi.org/10.1111/1469-8676.12985"
 
 - order: 8
+  id: contact-history-tsum
   type: Journal article
   category: Research publication
   year: "2016"
@@ -104,6 +112,7 @@
       url: "https://naijingl.github.io/files/Diagnosing_a_contact_history_for_Tsum.pdf"
 
 - order: 9
+  id: tianjin-tones
   type: Journal article
   category: Research publication
   year: "2012"
@@ -115,6 +124,7 @@
     Liu, Naijing. 2012. “Study of monosyllabic tones in the Tianjin Dialect.” Modern Language: Linguistic Research 3: 10–11. Published in Chinese.
 
 - order: 10
+  id: autobiography-text
   type: Journal article
   category: Research publication
   year: "2012"
@@ -129,6 +139,7 @@
       url: "https://naijingl.github.io/files/浅析自传语篇.pdf"
 
 - order: 11
+  id: indie-pop-lyrics
   type: Journal article
   category: Research publication
   year: "2012"
@@ -143,6 +154,7 @@
       url: "https://naijingl.github.io/files/浅析小清新风格歌词_刘乃菁1.pdf"
 
 - order: 12
+  id: documenting-kuke
   type: Documentation collection
   category: Documentation collection
   year: "2026"
@@ -159,6 +171,7 @@
       url: "https://hdl.handle.net/2196/539e5e86-eb44-4f42-82ab-63ac02570bc0"
 
 - order: 13
+  id: documenting-tsum
   type: Documentation collection
   category: Documentation collection
   year: "2026"
@@ -170,6 +183,7 @@
     Liu, Naijing. 2026. “Documenting Tsum.” Sustainable Digital Scholarship, Bodleian Libraries, University of Oxford.
 
 - order: 14
+  id: kutang-kuke
   type: Documentation collection
   category: Documentation collection
   year: "2024"
@@ -184,6 +198,7 @@
       url: "https://doi.org/10.26278/HMMT-0782"
 
 - order: 15
+  id: tsum-data
   type: Documentation collection
   category: Documentation collection
   year: "2016"
@@ -198,6 +213,7 @@
       url: "https://catalog.paradisec.org.au/collections/NL1"
 
 - order: 16
+  id: tianjin-recordings
   type: Documentation collection
   category: Documentation collection
   year: "2016"
@@ -212,6 +228,7 @@
       url: "https://doi.org/10.26278/X8KJ-1567"
 
 - order: 17
+  id: living-traditions-tsum
   type: Other research output
   category: Other research output
   year: "2026"
@@ -221,8 +238,12 @@
   venue: "Community material"
   citation: >-
     Liu, Naijing, and Tsering Bhuti Lama. 2026. Community material: “Living Traditions of Tsum Valley.”
+  resources:
+    - label: "Cover (PDF)"
+      url: "/files/Living_Traditions_of_Tsum_Valley_cover.pdf"
 
 - order: 18
+  id: kuke-stories
   type: Other research output
   category: Other research output
   year: "2026"
@@ -234,6 +255,7 @@
     Liu, Naijing, and Dolma Choekyi Lama. 2026–ongoing. Community material webpage: “Kuke: a Place of Stories.”
 
 - order: 19
+  id: traditional-food-tsum
   type: Other research output
   category: Other research output
   year: "2018"
@@ -248,6 +270,7 @@
       url: "https://www.academia.edu/40563743/The_Traditional_Food_of_Tsum_San"
 
 - order: 20
+  id: heart-of-tsum
   type: Other research output
   category: Other research output
   year: "2017"

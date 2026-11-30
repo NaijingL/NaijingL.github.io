@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Hello, I am Naijing."
-excerpt: "About me"
+excerpt: "Naijing Liu, linguist at the University of Oxford. Research on prosody, phonology, and language documentation in Tsum and Kuke."
 author_profile: true
 redirect_from: 
   - /about/
