@@ -39,6 +39,15 @@ author_profile: true
       <figcaption>{{ language.caption | escape }}</figcaption>
     </figure>
     {% endif %}
+    {% if language.archive_preview %}
+    <aside class="archive-preview" aria-label="{{ language.archive_preview.name | escape }} collection preview">
+      <p class="archive-preview-label">{{ language.archive_preview.label | escape }}</p>
+      <h3><a href="{{ language.archive_preview.url | escape }}" target="_blank" rel="noopener noreferrer">{{ language.archive_preview.title | escape }}</a></h3>
+      <p>{{ language.archive_preview.description | escape }}</p>
+      <p class="archive-preview-meta">{{ language.archive_preview.metadata | escape }}</p>
+      <a class="archive-preview-open" href="{{ language.archive_preview.url | escape }}" target="_blank" rel="noopener noreferrer">Open collection on ELAR <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    </aside>
+    {% endif %}
     {% if language.materials %}
     <div class="language-materials">
       <h3>Community materials</h3>

@@ -120,6 +120,49 @@
   margin: 0;
 }
 
+.archive-preview {
+  grid-column: 1 / -1;
+  padding: 1.15rem 1.3rem;
+  margin-top: 1rem;
+  border: 1px solid #bbc9c3;
+  border-left: 4px solid #235d59;
+  border-radius: 3px;
+  background: #f4f5ed;
+  color: #494e52;
+}
+
+.archive-preview p {
+  margin: 0 0 0.65rem;
+}
+
+.archive-preview .archive-preview-label {
+  font-size: 0.78em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #235d59;
+}
+
+.archive-preview h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.12em;
+  line-height: 1.4;
+}
+
+.archive .archive-preview h3 a,
+.archive .archive-preview .archive-preview-open {
+  color: #235d59;
+}
+
+.archive-preview .archive-preview-meta {
+  font-size: 0.85em;
+  color: #59636a;
+}
+
+.archive-preview-open {
+  display: inline-block;
+  font-size: 0.9em;
+}
+
 .language-photo img {
   display: block;
   width: 100%;

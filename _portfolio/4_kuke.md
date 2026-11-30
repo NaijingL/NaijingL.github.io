@@ -7,9 +7,14 @@ anchor: kuke
 region: "Himalayas · Nepal"
 focus: "Language documentation, linguistic ecology, and community collaboration"
 excerpt: "Documentation of Kuke, also known as Kutang, and collaboration on community materials."
+archive_preview:
+  name: "Endangered Languages Archive"
+  label: "ELAR · Collection DK0839"
+  title: "Documenting Kuke: the linguistic ecology of a ‘stolen’ language in Nepal"
+  description: "Language documentation exploring Kuke and its linguistic and social context in Nepal."
+  metadata: "Kuke (Kutang) · Nepal · Naijing Liu"
+  url: "https://www.elararchive.org/dk0839"
 resources:
-  - label: "Documenting Kuke · ELAR"
-    url: "https://www.elararchive.org/dk0839"
   - label: "Kutang (Kuke) archive · PARADISEC NL3"
     url: "https://doi.org/10.26278/HMMT-0782"
 ---
