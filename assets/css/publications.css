@@ -16,6 +16,7 @@
   display: block;
   margin-bottom: 0.35rem;
   font-weight: 700;
+  color: #344f62;
 }
 
 .publication-filter input,
@@ -33,14 +34,16 @@
 
 .publication-item {
   padding: 1.1rem 0;
-  border-bottom: 1px solid #e4e4e4;
+  border-bottom: 1px solid #d8d2c1;
+  color: #41494b;
 }
 
 .publication-group-title {
   margin: 1.5rem 0 0;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #e4e4e4;
+  border-bottom: 1px solid #ccc9b6;
   font-size: 1.15em;
+  color: #235d59;
 }
 
 .publication-group:first-child .publication-group-title {
@@ -58,6 +61,20 @@
 
 .publication-title {
   font-weight: 400;
+  color: #41494b;
+}
+
+.publication-authors {
+  color: #344f62;
+}
+
+.archive a.publication-title {
+  color: #276b75;
+}
+
+.archive a.publication-title:hover,
+.archive a.publication-title:focus {
+  color: #174e56;
 }
 
 .archive a.publication-title,
@@ -72,6 +89,7 @@
 
 .publication-venue {
   font-style: italic;
+  color: #785c40;
 }
 
 .publication-status {
@@ -80,7 +98,7 @@
   padding: 0.08rem 0.45rem;
   border-radius: 0.2rem;
   background: #f3eee2;
-  color: #604b1d;
+  color: #785c40;
   font-size: 0.8em;
   font-style: normal;
   white-space: nowrap;
@@ -97,10 +115,10 @@
 .publication-cite {
   display: inline-block;
   padding: 0.2rem 0.55rem;
-  border: 1px solid #d8d8d8;
+  border: 1px solid #c7cbbf;
   border-radius: 0.2rem;
-  background: #fff;
-  color: #444;
+  background: #faf5e9;
+  color: #344f62;
   font-size: 0.82em;
   line-height: 1.5;
   text-decoration: none;
@@ -110,8 +128,8 @@
 .publication-resource:focus,
 .publication-cite:hover,
 .publication-cite:focus {
-  border-color: #777;
-  color: #111;
+  border-color: #54736c;
+  color: #235d59;
 }
 
 .publication-cite {

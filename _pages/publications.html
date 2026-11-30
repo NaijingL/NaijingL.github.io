@@ -52,6 +52,7 @@ author_profile: true
   {% for publication in category_publications %}
     {% capture search_text %}{{ publication.title }} {{ publication.authors }} {{ publication.venue }} {{ publication.status }} {{ publication.type }}{% endcapture %}
     {% assign title_resource = publication.resources | first %}
+    {% assign title_url = title_resource.url | default: "" | strip %}
     <article class="publication-item"
       data-publication
       data-type="{{ publication.category | downcase | escape }}"
@@ -59,13 +60,16 @@ author_profile: true
       data-search="{{ search_text | strip_html | downcase | escape }}">
       <p class="publication-citation">
         <span class="publication-authors">{{ publication.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% if publication.year_label != "" %} ({{ publication.year_label }}){% endif %}.
-        {% if title_resource.url != blank %}<a class="publication-title" href="{{ title_resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
+        {% if title_url != "" and title_url != "#" %}<a class="publication-title" href="{{ title_url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}<span class="publication-title">{{ publication.title | escape }}</span>{% endif %}.
         {% if publication.venue != "" %} <span class="publication-venue">{{ publication.venue | escape }}</span>.{% endif %}
         {% if publication.status %} <span class="publication-status">{{ publication.status | escape }}</span>{% endif %}
       </p>
       <div class="publication-actions">
         {% for resource in publication.resources %}
-          <a class="publication-resource" href="{{ resource.url | escape }}" target="_blank" rel="noopener noreferrer">{{ resource.label | escape }}</a>
+          {% assign resource_url = resource.url | default: "" | strip %}
+          {% if resource_url != "" and resource_url != "#" %}
+          <a class="publication-resource" href="{{ resource_url | escape }}" target="_blank" rel="noopener noreferrer">{{ resource.label | escape }}</a>
+          {% endif %}
         {% endfor %}
         <button class="publication-cite" type="button" aria-label="Copy citation for {{ publication.title | escape }}" aria-live="polite" data-citation="{{ publication.citation | escape }}">Cite</button>
       </div>
