@@ -4,74 +4,69 @@ title: "Language Portfolio"
 permalink: /portfolio/
 author_profile: true
 ---
-
 {% include base_path %}
-
-
+{% assign languages = site.portfolio | sort: "order" %}
 <div class="language-portfolio">
-  <p class="portfolio-intro">My work brings together phonology, prosody, language documentation, and community collaboration. Here are the languages and communities I have worked with through fieldwork, research assistance, and language revitalisation.</p>
-
-  {% assign languages = site.portfolio | sort: "order" %}
+  <header class="portfolio-introduction">
+    <p class="portfolio-eyebrow">Fieldwork / Documentation / Collaboration</p>
+    <p class="portfolio-intro">My work brings together phonology, prosody, language documentation, and community collaboration.</p>
+    <p class="portfolio-intro-note">Languages and communities I have worked with through fieldwork, research assistance, and language revitalisation.</p>
+  </header>
   <nav class="portfolio-nav" aria-label="Languages and regions">
     {% for language in languages %}
-      <a href="#{{ language.anchor }}">{{ language.short_title | escape }}</a>
+    <a href="#{{ language.anchor }}"><span class="portfolio-nav-number" aria-hidden="true">0{{ forloop.index }}</span>{{ language.short_title | escape }}</a>
     {% endfor %}
   </nav>
-
   {% for language in languages %}
-  <section class="language-profile{% if language.image %} language-profile--illustrated{% endif %}" id="{{ language.anchor }}" aria-labelledby="{{ language.anchor }}-title">
-    <div class="language-profile-copy">
+  <section class="language-profile" id="{{ language.anchor }}" aria-labelledby="{{ language.anchor }}-title">
+    <header class="language-profile-heading">
+      <p class="language-number" aria-hidden="true">0{{ forloop.index }}</p>
       <p class="language-region">{{ language.region | escape }}</p>
       <h2 id="{{ language.anchor }}-title">{{ language.title | escape }}</h2>
       <p class="language-focus">{{ language.focus | escape }}</p>
+    </header>
+    <div class="language-body">
+      {% if language.image %}
+      <figure class="language-photo">
+        <img src="{{ base_path }}{{ language.image }}" alt="{{ language.image_alt | escape }}" loading="lazy">
+        <figcaption>{{ language.caption | escape }}</figcaption>
+      </figure>
+      {% endif %}
       <div class="language-description">{{ language.content | markdownify }}</div>
       {% if language.resources %}
-      <div class="language-links">
-        {% for resource in language.resources %}
-          <a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>
+      <div class="language-resources">
+        <h3>Archives &amp; resources</h3>
+        <ul class="language-links">
+          {% for resource in language.resources %}
+          <li><a href="{{ resource.url | escape }}">{{ resource.label | escape }} <span aria-hidden="true">↗</span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% if language.materials %}
+      <div class="language-materials">
+        <h3>Community materials</h3>
+        {% for material in language.materials %}
+        <article class="language-material">
+          <a class="material-cover" href="{{ base_path }}{{ material.url }}" aria-label="{{ material.link_label | escape }}: {{ material.title | escape }}">
+            <img src="{{ base_path }}{{ material.image }}" alt="{{ material.image_alt | escape }}" loading="lazy">
+          </a>
+          <div class="material-copy">
+            <p class="material-type">Booklet / {{ material.year }}</p>
+            <h4>{{ material.title | escape }}</h4>
+            <p class="material-byline">{{ material.authors | escape }}</p>
+            <p>{{ material.description | escape }}</p>
+            <a href="{{ base_path }}{{ material.url }}">{{ material.link_label | escape }} <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
         {% endfor %}
       </div>
       {% endif %}
     </div>
-    {% if language.image %}
-    <figure class="language-photo">
-      <img src="{{ base_path }}{{ language.image }}" alt="{{ language.image_alt | escape }}" loading="lazy">
-      <figcaption>{{ language.caption | escape }}</figcaption>
-    </figure>
-    {% endif %}
-    {% if language.archive_preview %}
-    <aside class="archive-preview" aria-label="{{ language.archive_preview.name | escape }} collection preview">
-      <p class="archive-preview-label">{{ language.archive_preview.label | escape }}</p>
-      <h3><a href="{{ language.archive_preview.url | escape }}" target="_blank" rel="noopener noreferrer">{{ language.archive_preview.title | escape }}</a></h3>
-      <p>{{ language.archive_preview.description | escape }}</p>
-      <p class="archive-preview-meta">{{ language.archive_preview.metadata | escape }}</p>
-      <a class="archive-preview-open" href="{{ language.archive_preview.url | escape }}" target="_blank" rel="noopener noreferrer">Open collection on ELAR <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-    </aside>
-    {% endif %}
-    {% if language.materials %}
-    <div class="language-materials">
-      <h3>Community materials</h3>
-      {% for material in language.materials %}
-      <article class="language-material">
-        <a class="material-cover" href="{{ base_path }}{{ material.url }}" aria-label="{{ material.link_label | escape }}: {{ material.title | escape }}">
-          <img src="{{ base_path }}{{ material.image }}" alt="{{ material.image_alt | escape }}" loading="lazy">
-        </a>
-        <div>
-          <h4>{{ material.title | escape }}</h4>
-          <p class="material-byline">{{ material.authors | escape }} · {{ material.year }}</p>
-          <p>{{ material.description | escape }}</p>
-          <a href="{{ base_path }}{{ material.url }}">{{ material.link_label | escape }}</a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% endif %}
   </section>
   {% endfor %}
-
   <section class="portfolio-further" aria-labelledby="further-language-experience">
     <h2 id="further-language-experience">Further language experience</h2>
     <p>My experience also includes Bumthang through a field methods class, Sherpa and Standard Tibetan, and assisting with recording sessions for Kengka.</p>
   </section>
 </div>
-
