@@ -1,13 +1,16 @@
 # main links links
 main:
+  - title: "Overview"
+    url: /
+
   - title: "Publications"
     url: /publications/
 
-  - title: "Teaching"
-    url: /teaching/    
-    
   - title: "Languages & Fieldwork"
     url: /portfolio/
+
+  - title: "Teaching"
+    url: /teaching/
   
   - title: "CV"
     url: /cv/

@@ -1,0 +1,35 @@
+---
+layout: compress
+---
+{% include base_path %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/safari-pinned-tab.svg">
+    {% if page.editorial_style %}
+    <link rel="stylesheet" href="{{ base_path }}/assets/css/{{ page.editorial_style }}.css">
+    {% endif %}
+    <link rel="stylesheet" href="{{ base_path }}/assets/css/editorial.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {% include editorial-header.html %}
+    <main class="archive {% if page.home_overview %}home-page{% else %}inner-page{% endif %}" id="main-content">
+      {% if page.home_overview %}
+        {% include home-overview.html %}
+      {% else %}
+        <header class="page-heading">
+          <h1>{{ page.title | escape }}</h1>
+        </header>
+        {{ content }}
+      {% endif %}
+    </main>
+    {% include editorial-footer.html %}
+    {% if page.editorial_style == "publications" %}
+    <script src="{{ base_path }}/assets/js/publications.js" defer></script>
+    {% endif %}
+  </body>
+</html>

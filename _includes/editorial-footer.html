@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div>
+    <p>{{ site.author.location | escape }}</p>
+    <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>
+  </div>
+  <nav aria-label="Contact and profiles">
+    <a href="https://www.ling-phil.ox.ac.uk/people/naijing-liu">Oxford profile ↗</a>
+    <a href="https://www.some.ox.ac.uk/people/?_s=naijing%20liu">Somerville ↗</a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn ↗</a>
+    <a href="{{ site.author.orcid | escape }}">ORCID ↗</a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
+  </nav>
+</footer>

@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="identity" href="{{ base_path }}/">{{ site.author.name | escape }}<span>Linguist</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      {% for link in site.data.navigation.main %}
+      <a href="{{ base_path }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
