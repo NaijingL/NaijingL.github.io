@@ -45,7 +45,7 @@ author_profile: true
 <div id="publication-list" class="publication-list">
   {% assign publications = site.data.publications | sort: "order" %}
   {% for category in site.data.publication_categories %}
-    {% assign category_publications = publications | where: "type", category.type %}
+    {% assign category_publications = publications | where: "category", category.type %}
     {% if category_publications.size > 0 %}
     <section class="publication-group" data-publication-group aria-labelledby="publication-group-{{ forloop.index }}">
       <h2 class="publication-group-title" id="publication-group-{{ forloop.index }}">{{ category.title }}</h2>
@@ -54,7 +54,7 @@ author_profile: true
     {% assign title_resource = publication.resources | first %}
     <article class="publication-item"
       data-publication
-      data-type="{{ publication.type | downcase | escape }}"
+      data-type="{{ publication.category | downcase | escape }}"
       data-year="{{ publication.year }}"
       data-search="{{ search_text | strip_html | downcase | escape }}">
       <p class="publication-citation">

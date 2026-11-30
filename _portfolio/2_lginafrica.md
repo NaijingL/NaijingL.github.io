@@ -1,10 +1,17 @@
 ---
-title: "Language in Africa"
-excerpt: "Visiting community museum in Kanye, Botswana. <br/><img src='/images/kanyemuseum.jpg'>"
+title: "African languages"
+short_title: "African languages"
 collection: portfolio
+order: 4
+anchor: africa
+region: "Botswana · Ethiopia"
+focus: "Language, culture, and anthropological research"
+excerpt: "Linguistic and anthropological research experience in Botswana and Ethiopia."
+image: /images/kanyemuseum.jpg
+image_alt: "A group visiting the Kgosi Bathoen II Memorial Museum in Kanye, Botswana."
+caption: "Visiting the community museum in Kanye, Botswana."
 ---
 
-Language in Botswana: Setswana and other dialects, Khoisan language
-Language in Ethiopia： Afar language spoken in Samara and Logia. 
+My experience in Africa includes anthropological and linguistic research in Botswana and Ethiopia. My language experience includes Setswana and Kufo, alongside an interest in Afar as spoken in Samara and Logia, Ethiopia.
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+This work contributes to my broader interest in the connections between language, cultural practices, and social life.

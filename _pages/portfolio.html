@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Language Portfolio"
 permalink: /portfolio/
 author_profile: true
 ---
@@ -8,7 +8,43 @@ author_profile: true
 {% include base_path %}
 
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+<div class="language-portfolio">
+  <p class="portfolio-intro">My work brings together phonology, prosody, language documentation, and community collaboration. Here are the languages and communities I have worked with through fieldwork, research assistance, and language revitalisation.</p>
+
+  {% assign languages = site.portfolio | sort: "order" %}
+  <nav class="portfolio-nav" aria-label="Languages and regions">
+    {% for language in languages %}
+      <a href="#{{ language.anchor }}">{{ language.short_title | escape }}</a>
+    {% endfor %}
+  </nav>
+
+  {% for language in languages %}
+  <section class="language-profile{% if language.image %} language-profile--illustrated{% endif %}" id="{{ language.anchor }}" aria-labelledby="{{ language.anchor }}-title">
+    <div class="language-profile-copy">
+      <p class="language-region">{{ language.region | escape }}</p>
+      <h2 id="{{ language.anchor }}-title">{{ language.title | escape }}</h2>
+      <p class="language-focus">{{ language.focus | escape }}</p>
+      <div class="language-description">{{ language.content | markdownify }}</div>
+      {% if language.resources %}
+      <div class="language-links">
+        {% for resource in language.resources %}
+          <a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% if language.image %}
+    <figure class="language-photo">
+      <img src="{{ base_path }}{{ language.image }}" alt="{{ language.image_alt | escape }}" loading="lazy">
+      <figcaption>{{ language.caption | escape }}</figcaption>
+    </figure>
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <section class="portfolio-further" aria-labelledby="further-language-experience">
+    <h2 id="further-language-experience">Further language experience</h2>
+    <p>My experience also includes Bumthang through a field methods class, Sherpa and Standard Tibetan, and assisting with recording sessions for Kengka.</p>
+  </section>
+</div>
 

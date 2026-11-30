@@ -1,5 +1,6 @@
 - order: 1
   type: Journal article
+  category: Research publication
   year: "2026"
   year_label: "2026"
   title: "Phonetic Characterization of Stop Manner Contrasts in Four Australian Languages"
@@ -10,6 +11,7 @@
 
 - order: 2
   type: Conference paper
+  category: Research publication
   year: "2026"
   year_label: "2026"
   title: "WARDEN: Endangered Indigenous Language Transcription and Translation with 6 Hours of Training Data"
@@ -23,6 +25,7 @@
 
 - order: 3
   type: Book chapter
+  category: Research publication
   year: ""
   year_label: ""
   title: "Particles at the Interface between Information Structure and Discourse in Tsum"
@@ -34,6 +37,7 @@
 
 - order: 4
   type: Journal article
+  category: Research publication
   year: ""
   year_label: ""
   title: "From monk-killing to blessing: the moral afterlives of yartsa gunbu"
@@ -45,6 +49,7 @@
 
 - order: 5
   type: Book review
+  category: Book review
   year: "2024"
   year_label: "2024"
   title: "Book review: Words of Wonders (2nd edition and Chinese version)"
@@ -58,6 +63,7 @@
 
 - order: 6
   type: Book chapter
+  category: Research publication
   year: "2023"
   year_label: "2023"
   title: "The post-pandemic ‘Transformation’ Crisis in African Universities: Strike in the University of Botswana"
@@ -71,6 +77,7 @@
 
 - order: 7
   type: Book review
+  category: Book review
   year: "2020"
   year_label: "2020"
   title: "Book review: Learning and Using Languages in Ethnographic Research"
@@ -84,6 +91,7 @@
 
 - order: 8
   type: Journal article
+  category: Research publication
   year: "2016"
   year_label: "2016"
   title: "Diagnosing a contact history for Tsum"
@@ -97,6 +105,7 @@
 
 - order: 9
   type: Journal article
+  category: Research publication
   year: "2012"
   year_label: "2012"
   title: "Study of monosyllabic tones in the Tianjin Dialect"
@@ -107,6 +116,7 @@
 
 - order: 10
   type: Journal article
+  category: Research publication
   year: "2012"
   year_label: "2012"
   title: "An analysis of the restriction of the first appearance and the second appearance in the autobiography text"
@@ -120,6 +130,7 @@
 
 - order: 11
   type: Journal article
+  category: Research publication
   year: "2012"
   year_label: "2012"
   title: "A linguistic analysis of lyrics in Indie Pop Songs"
@@ -133,6 +144,7 @@
 
 - order: 12
   type: Documentation collection
+  category: Documentation collection
   year: "2026"
   year_label: "2025–2027"
   title: "Documenting Kuke: the linguistic ecology of a ‘stolen’ language in Nepal"
@@ -148,6 +160,7 @@
 
 - order: 13
   type: Documentation collection
+  category: Documentation collection
   year: "2026"
   year_label: "2026"
   title: "Documenting Tsum"
@@ -158,6 +171,7 @@
 
 - order: 14
   type: Documentation collection
+  category: Documentation collection
   year: "2024"
   year_label: "2024"
   title: "Kutang (Kuke)"
@@ -171,6 +185,7 @@
 
 - order: 15
   type: Documentation collection
+  category: Documentation collection
   year: "2016"
   year_label: "2016–present"
   title: "Tsum Data Collection"
@@ -184,6 +199,7 @@
 
 - order: 16
   type: Documentation collection
+  category: Documentation collection
   year: "2016"
   year_label: "2016–2018"
   title: "Tianjin Recordings"
@@ -197,6 +213,7 @@
 
 - order: 17
   type: Other research output
+  category: Other research output
   year: "2026"
   year_label: "2026"
   title: "Living Traditions of Tsum Valley"
@@ -207,6 +224,7 @@
 
 - order: 18
   type: Other research output
+  category: Other research output
   year: "2026"
   year_label: "2026–ongoing"
   title: "Kuke: a Place of Stories"
@@ -217,6 +235,7 @@
 
 - order: 19
   type: Other research output
+  category: Other research output
   year: "2018"
   year_label: "2018"
   title: "The Traditional Food of Tsum: San"
@@ -230,6 +249,7 @@
 
 - order: 20
   type: Other research output
+  category: Other research output
   year: "2017"
   year_label: "2017"
   title: "The Heart of Tsum"
